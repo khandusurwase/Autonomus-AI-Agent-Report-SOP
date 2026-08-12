@@ -1,0 +1,8 @@
+1)
+{
+  "request": "Generate a Standard Operating Procedure (SOP) for engineering teams on how to perform microservices deployment code reviews, specifically focusing on security validation and database migration scripts."
+}
+2)
+{
+    "request": "Hey agent, we need to completely overhaul our product delivery approach. Management says we must implement a hyper-speed, continuous deployment flow to push features to production every hour without manual intervention, but the compliance office just sent an email saying we must also mandate a 4-tiered manual human sign-off panel for every patch to pass audit. I think this should be a hybrid Technical Design Document and Business Proposal. Figure out the process, fill in the blanks, make the necessary assumptions, and make it look professional."
+}
